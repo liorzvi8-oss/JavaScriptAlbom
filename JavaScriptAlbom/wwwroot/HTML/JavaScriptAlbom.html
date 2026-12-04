@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>JavaScript Albom</title>
+    <script type="text/javascript">
+        var albomSize = 3;
+        var counter = 1;
+        function nextImage()
+        {
+            if (counter < albomSize) {
+                counter++;
+            }
+            else {
+                counter = 1;
+            }
+            document.getElementById("albom").src = "../Images/Bike" + counter + ".jpg";
+        }
+        function prevImage()
+        {
+            if (counter > 1)
+            {
+                counter--;
+            }
+            else
+            {
+                counter = albomSize;
+            }
+            document.getElementById("albom").src = "../Images/Bike" + counter + ".jpg";
+        }
+    </script>
+</head>
+<body>
+    <div align="center">
+        <h1>JavaScript Albom</h1>
+        <br />
+        <a href="javascript:void(0);" onclick="prevImage()">Prev</a>
+        <a href="javascript:void(0);" onclick="nextImage()">Next</a>
+        <br />
+        <br />
+        <img id="albom" src="../Images/Bike1.jpg" alt="Bike image" height="300" />
+    </div>
+</body>
+</html>
